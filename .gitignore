@@ -1,0 +1,9 @@
+# https://cursor.com/docs/context/ignore-files#configuring-cursorignore
+**/.env
+__pycache__/
+*.py[cod]
+node_modules/
+frontend/dist/
+.pytest_cache/
+.venv/
+.idea/
